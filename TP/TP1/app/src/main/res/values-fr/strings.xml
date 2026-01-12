@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hello France</string>
+    <string name="hello_world">Bonjour le monde</string>
+    <string name="quit">Quitter</string>
+    <string name="toast_quit">On quitte l\'activité</string>
+    <string name="france_map_cd">Carte de la France</string>
+</resources>

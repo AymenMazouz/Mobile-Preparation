@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">HelloFrance</string>
+    <string name="hello_world">Hello World</string>
+    <string name="quit">Quit</string>
+    <string name="toast_quit">Let\'s quit the activity</string>
+    <string name="france_map_cd">Map of France</string>
+
+</resources>
